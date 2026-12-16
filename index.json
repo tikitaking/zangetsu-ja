@@ -1,0 +1,3346 @@
+{
+  "name": "Japanese extensions (unofficial)",
+  "badgeLabel": "JA",
+  "signingKey": "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2",
+  "contact": {
+    "website": "https://github.com/tikitaking/zangetsu-ja"
+  },
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "Alphapolis",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.alphapolis",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.alphapolis-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/alphapolis/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.alphapolis-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "1943011614685426671",
+            "name": "Alphapolis",
+            "language": "ja",
+            "homeUrl": "https://www.alphapolis.co.jp"
+          }
+        ]
+      },
+      {
+        "name": "Ameba Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.amebamanga",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.amebamanga-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/amebamanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.amebamanga-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2623577517578458051",
+            "name": "Ameba Manga",
+            "language": "ja",
+            "homeUrl": "https://dokusho-ojikan.jp"
+          }
+        ]
+      },
+      {
+        "name": "Asacomi",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.asacomi",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.asacomi-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/asacomi/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.asacomi-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6455606609436338494",
+            "name": "Asacomi",
+            "language": "ja",
+            "homeUrl": "https://asacomi.jp"
+          }
+        ]
+      },
+      {
+        "name": "Bibibi Comic",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.bibibicomic",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.bibibicomic-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/bibibicomic/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.bibibicomic-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3726193166490568923",
+            "name": "Bibibi Comic",
+            "language": "ja",
+            "homeUrl": "https://bibibi-comic.com"
+          }
+        ]
+      },
+      {
+        "name": "Big Comics",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.bigcomics",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.bigcomics-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/bigcomics/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.bigcomics-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2944603286439592172",
+            "name": "Big Comics",
+            "language": "ja",
+            "homeUrl": "https://bigcomics.jp"
+          }
+        ]
+      },
+      {
+        "name": "Booklista Studio",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.booklistastudio",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.booklistastudio-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/booklistastudio/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.booklistastudio-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4993360009034397146",
+            "name": "Booklista Studio",
+            "language": "ja",
+            "homeUrl": "https://studio.booklista.co.jp"
+          }
+        ]
+      },
+      {
+        "name": "BookLive",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.booklive",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.booklive-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/booklive/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.booklive-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7845281380500415137",
+            "name": "BookLive",
+            "language": "ja",
+            "homeUrl": "https://booklive.jp"
+          }
+        ]
+      },
+      {
+        "name": "BookWalker Japan",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.bookwalkerjp",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.bookwalkerjp-v1.6.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/bookwalkerjp/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.bookwalkerjp-v1.6.7.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7753308828123873766",
+            "name": "BookWalker Japan",
+            "language": "ja",
+            "homeUrl": "https://bookwalker.jp"
+          }
+        ]
+      },
+      {
+        "name": "Ciao Plus",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.ciaoplus",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.ciaoplus-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/ciaoplus/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.ciaoplus-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1585589665574145721",
+            "name": "Ciao Plus",
+            "language": "ja",
+            "homeUrl": "https://ciao.shogakukan.co.jp"
+          }
+        ]
+      },
+      {
+        "name": "C'moA",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.cmoa",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.cmoa-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/cmoa/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.cmoa-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "1222039348961733003",
+            "name": "C'moA",
+            "language": "ja",
+            "homeUrl": "https://www.cmoa.jp"
+          }
+        ]
+      },
+      {
+        "name": "Comic Action",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.comicaction",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicaction-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/comicaction/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicaction-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3399001455113605946",
+            "name": "Comic Action",
+            "language": "ja",
+            "homeUrl": "https://comic-action.com"
+          }
+        ]
+      },
+      {
+        "name": "Comic Boost",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.comicboost",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicboost-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/comicboost/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicboost-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1188951475836296058",
+            "name": "Comic Boost",
+            "language": "ja",
+            "homeUrl": "https://comic-boost.com"
+          }
+        ]
+      },
+      {
+        "name": "Comic Border",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.comicborder",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicborder-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/comicborder/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicborder-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1077630719925082256",
+            "name": "Comic Border",
+            "language": "ja",
+            "homeUrl": "https://comicborder.com"
+          }
+        ]
+      },
+      {
+        "name": "Comic Days",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.comicdays",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicdays-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/comicdays/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicdays-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5332604811772266259",
+            "name": "Comic Days",
+            "language": "ja",
+            "homeUrl": "https://comic-days.com"
+          }
+        ]
+      },
+      {
+        "name": "Comic Earth Star",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.comicearthstar",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicearthstar-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/comicearthstar/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicearthstar-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3574188328700228273",
+            "name": "Comic Earth Star",
+            "language": "ja",
+            "homeUrl": "https://comic-earthstar.com"
+          }
+        ]
+      },
+      {
+        "name": "Comic Festa",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.comicfesta",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicfesta-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/comicfesta/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicfesta-v1.6.5.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "8029218690220992872",
+            "name": "Comic Festa",
+            "language": "ja",
+            "homeUrl": "https://comic.iowl.jp"
+          }
+        ]
+      },
+      {
+        "name": "COMIC FUZ",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.comicfuz",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicfuz-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/comicfuz/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicfuz-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7341666123577520203",
+            "name": "COMIC FUZ",
+            "language": "ja",
+            "homeUrl": "https://comic-fuz.com"
+          }
+        ]
+      },
+      {
+        "name": "Comic Gardo",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.comicgardo",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicgardo-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/comicgardo/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicgardo-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3118962894631295374",
+            "name": "Comic Gardo",
+            "language": "ja",
+            "homeUrl": "https://comic-gardo.com"
+          }
+        ]
+      },
+      {
+        "name": "Comic Grast",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.comicgrast",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicgrast-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/comicgrast/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicgrast-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "218928749727744731",
+            "name": "Comic Grast",
+            "language": "ja",
+            "homeUrl": "https://novema.jp"
+          }
+        ]
+      },
+      {
+        "name": "G-Comi",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.comicmedu",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicmedu-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/gcomi/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicmedu-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7310112963091407823",
+            "name": "G-Comi",
+            "language": "ja",
+            "homeUrl": "https://g-comi.jp"
+          }
+        ]
+      },
+      {
+        "name": "Kiraboshi",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.comicmeteor",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicmeteor-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/comicmeteor/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicmeteor-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7760875295931980663",
+            "name": "Kiraboshi",
+            "language": "ja",
+            "homeUrl": "https://kirapo.jp"
+          }
+        ]
+      },
+      {
+        "name": "Comic Nettai",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.comicnettai",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicnettai-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/comicnettai/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicnettai-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1398057210066455013",
+            "name": "Comic Nettai",
+            "language": "ja",
+            "homeUrl": "https://www.comicnettai.com"
+          }
+        ]
+      },
+      {
+        "name": "Comic Ogyaaa",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.comicogyaaa",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicogyaaa-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/comicogyaaa/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicogyaaa-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3754263546482783493",
+            "name": "Comic Ogyaaa",
+            "language": "ja",
+            "homeUrl": "https://comic-ogyaaa.com"
+          }
+        ]
+      },
+      {
+        "name": "Comic Pash",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.comicpash",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicpash-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/comicpash/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicpash-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6626616605316433619",
+            "name": "Comic Pash",
+            "language": "ja",
+            "homeUrl": "https://comicpash.jp"
+          }
+        ]
+      },
+      {
+        "name": "Comic Ride",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.comicride",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicride-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/comicride/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicride-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6786869574657969795",
+            "name": "Comic Ride",
+            "language": "ja",
+            "homeUrl": "https://comicride.jp"
+          }
+        ]
+      },
+      {
+        "name": "Comic Room Base",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.comicroombase",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicroombase-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/comicroombase/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicroombase-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1887776535756811938",
+            "name": "Comic Room Base",
+            "language": "ja",
+            "homeUrl": "https://comic-room-base.com"
+          }
+        ]
+      },
+      {
+        "name": "Comic Ryu",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.comicryu",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicryu-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/comicryu/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicryu-v1.6.5.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "1496675570830588004",
+            "name": "Comic Ryu",
+            "language": "ja",
+            "homeUrl": "https://comic-ryu.jp"
+          }
+        ]
+      },
+      {
+        "name": "Comic Seasons",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.comicseasons",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicseasons-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/comicseasons/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicseasons-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5198063407173750376",
+            "name": "Comic Seasons",
+            "language": "ja",
+            "homeUrl": "https://comic-seasons.com"
+          }
+        ]
+      },
+      {
+        "name": "Comic Trail",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.comictrail",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comictrail-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/comictrail/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comictrail-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1668208127536452428",
+            "name": "Comic Trail",
+            "language": "ja",
+            "homeUrl": "https://comic-trail.com"
+          }
+        ]
+      },
+      {
+        "name": "Comic Y-OURs",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.comicyours",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicyours-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/comicyours/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comicyours-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6785510785647577495",
+            "name": "Comic Y-OURs",
+            "language": "ja",
+            "homeUrl": "https://comic-y-ours.com"
+          }
+        ]
+      },
+      {
+        "name": "Comirela",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.comirela",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comirela-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/comirela/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.comirela-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "58641447023846824",
+            "name": "Comirela",
+            "language": "ja",
+            "homeUrl": "https://comirela.com"
+          }
+        ]
+      },
+      {
+        "name": "Corocoro Online",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.corocoroonline",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.corocoroonline-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/corocoroonline/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.corocoroonline-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7153368437486297689",
+            "name": "Corocoro Online",
+            "language": "ja",
+            "homeUrl": "https://www.corocoro.jp"
+          }
+        ]
+      },
+      {
+        "name": "Corona EX",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.coronaex",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.coronaex-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/coronaex/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.coronaex-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4760608706245794364",
+            "name": "Corona EX",
+            "language": "ja",
+            "homeUrl": "https://to-corona-ex.com"
+          }
+        ]
+      },
+      {
+        "name": "CyComi",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.cycomi",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.cycomi-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/cycomi/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.cycomi-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8354556596244088751",
+            "name": "CyComi",
+            "language": "ja",
+            "homeUrl": "https://cycomi.com"
+          }
+        ]
+      },
+      {
+        "name": "DAYS NEO",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.daysneo",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.daysneo-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/daysneo/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.daysneo-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4655533104466661727",
+            "name": "DAYS NEO",
+            "language": "ja",
+            "homeUrl": "https://daysneo.com"
+          }
+        ]
+      },
+      {
+        "name": "Denno Mavo",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.dennomavo",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.dennomavo-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/dennomavo/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.dennomavo-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3771944966169823557",
+            "name": "電脳マヴォ",
+            "language": "ja",
+            "homeUrl": "https://mavo.takekuma.jp"
+          }
+        ]
+      },
+      {
+        "name": "DMM/FANZA",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.dmm",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.dmm-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/dmm/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.dmm-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7153958782880204235",
+            "name": "DMM",
+            "language": "ja",
+            "homeUrl": "https://book.dmm.com"
+          },
+          {
+            "id": "6425776937733405129",
+            "name": "FANZA",
+            "language": "ja",
+            "homeUrl": "https://book.dmm.co.jp"
+          }
+        ]
+      },
+      {
+        "name": "Docomo",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.docomo",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.docomo-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/docomo/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.docomo-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2833994049092509182",
+            "name": "Docomo",
+            "language": "ja",
+            "homeUrl": "https://dbook.docomo.ne.jp"
+          }
+        ]
+      },
+      {
+        "name": "Dokiraw",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.dokiraw",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.dokiraw-v1.6.20.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/dokiraw/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.dokiraw-v1.6.20.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106020",
+        "versionName": "1.6.20",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3967449247820755680",
+            "name": "Dokiraw",
+            "language": "ja",
+            "homeUrl": "https://dokiraw.quest"
+          }
+        ]
+      },
+      {
+        "name": "DreComi+",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.drecomics",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.drecomics-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/drecomics/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.drecomics-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "8766832343449907432",
+            "name": "DreComi+",
+            "language": "ja",
+            "homeUrl": "https://drecomi-plus.jp"
+          }
+        ]
+      },
+      {
+        "name": "eBookJapan",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.ebookjapan",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.ebookjapan-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/ebookjapan/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.ebookjapan-v1.6.5.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "124967435702149192",
+            "name": "eBookJapan",
+            "language": "ja",
+            "homeUrl": "https://ebookjapan.yahoo.co.jp"
+          }
+        ]
+      },
+      {
+        "name": "Feel Web",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.feelweb",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.feelweb-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/feelweb/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.feelweb-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "96841390298894778",
+            "name": "Feel Web",
+            "language": "ja",
+            "homeUrl": "https://feelweb.jp"
+          }
+        ]
+      },
+      {
+        "name": "FireCross",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.firecross",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.firecross-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/firecross/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.firecross-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6276622162610581454",
+            "name": "FireCross",
+            "language": "ja",
+            "homeUrl": "https://firecross.jp"
+          }
+        ]
+      },
+      {
+        "name": "Flower Comics",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.flowercomics",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.flowercomics-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/flowercomics/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.flowercomics-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6525907185900913523",
+            "name": "Flower Comics",
+            "language": "ja",
+            "homeUrl": "https://flowercomics.jp"
+          }
+        ]
+      },
+      {
+        "name": "FOD",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.fodfuji",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.fodfuji-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/fodfuji/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.fodfuji-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "813084616937908482",
+            "name": "FOD",
+            "language": "ja",
+            "homeUrl": "https://manga.fod.fujitv.co.jp"
+          }
+        ]
+      },
+      {
+        "name": "Gangan Online",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.ganganonline",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.ganganonline-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/ganganonline/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.ganganonline-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1467355738916791140",
+            "name": "Gangan Online",
+            "language": "ja",
+            "homeUrl": "https://www.ganganonline.com"
+          }
+        ]
+      },
+      {
+        "name": "GANMA!",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.ganma",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.ganma-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/ganma/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.ganma-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8045942616403978870",
+            "name": "GANMA!",
+            "language": "ja",
+            "homeUrl": "https://ganma.jp"
+          }
+        ]
+      },
+      {
+        "name": "Gaugau Monster Plus",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.gaugaumonsterplus",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.gaugaumonsterplus-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/gaugaumonsterplus/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.gaugaumonsterplus-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "9220365500598403749",
+            "name": "がうがうモンスター＋",
+            "language": "ja",
+            "homeUrl": "https://gaugau.futabanet.jp"
+          }
+        ]
+      },
+      {
+        "name": "Goraku Web",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.gorakuweb",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.gorakuweb-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/gorakuweb/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.gorakuweb-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "8261703368756535165",
+            "name": "Goraku Web",
+            "language": "ja",
+            "homeUrl": "https://gorakuweb.com"
+          }
+        ]
+      },
+      {
+        "name": "Hachiraw",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.hachiraw",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.hachiraw-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/hachiraw/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.hachiraw-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "8574043921162024664",
+            "name": "Hachiraw",
+            "language": "ja",
+            "homeUrl": "https://hachiraw.net"
+          }
+        ]
+      },
+      {
+        "name": "Hakusensha e-net",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.hakusensha",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.hakusensha-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/hakusensha/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.hakusensha-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3812676510487645204",
+            "name": "Hakusensha e-net",
+            "language": "ja",
+            "homeUrl": "https://www.hakusensha-e.net"
+          }
+        ]
+      },
+      {
+        "name": "Hana To Yume+",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.hanayume",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.hanayume-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/hanayume/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.hanayume-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6820605856874807465",
+            "name": "Hana To Yume+",
+            "language": "ja",
+            "homeUrl": "https://hanayume.com"
+          }
+        ]
+      },
+      {
+        "name": "HAYA Comic",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.hayacomic",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.hayacomic-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/hayacomic/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.hayacomic-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5820719158683766054",
+            "name": "HAYA Comic",
+            "language": "ja",
+            "homeUrl": "https://hayacomic.jp"
+          }
+        ]
+      },
+      {
+        "name": "Hentai-One",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.hentaione",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.hentaione-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/hentaione/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.hentaione-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "4943901964119803158",
+            "name": "Hentai-One",
+            "language": "ja",
+            "homeUrl": "https://hentai-one.com"
+          }
+        ]
+      },
+      {
+        "name": "HERO'S Web",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.herosweb",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.herosweb-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/herosweb/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.herosweb-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6981500022236807277",
+            "name": "HERO'S Web",
+            "language": "ja",
+            "homeUrl": "https://heros-web.com"
+          }
+        ]
+      },
+      {
+        "name": "Honto",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.honto",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.honto-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/honto/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.honto-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "4717734884893722363",
+            "name": "Honto",
+            "language": "ja",
+            "homeUrl": "https://honto.jp"
+          }
+        ]
+      },
+      {
+        "name": "Ichicomi",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.ichicomi",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.ichicomi-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/ichicomi/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.ichicomi-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2248461957459826404",
+            "name": "Ichicomi",
+            "language": "ja",
+            "homeUrl": "https://ichicomi.com"
+          }
+        ]
+      },
+      {
+        "name": "Idol. gravureprincess .date",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.idolgravureprincessdate",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.idolgravureprincessdate-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/idolgravureprincessdate/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.idolgravureprincessdate-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "5414342435310010512",
+            "name": "Idol. gravureprincess .date",
+            "language": "ja",
+            "homeUrl": "https://idol.gravureprincess.date"
+          }
+        ]
+      },
+      {
+        "name": "Jestful",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.jestful",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.jestful-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/jestful/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.jestful-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7655990874385542347",
+            "name": "Jestful",
+            "language": "ja",
+            "homeUrl": "https://jestful.net"
+          }
+        ]
+      },
+      {
+        "name": "Jmanga",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.jmanga",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.jmanga-v1.6.15.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/jmanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.jmanga-v1.6.15.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106015",
+        "versionName": "1.6.15",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6141590427749684419",
+            "name": "Jmanga",
+            "language": "ja",
+            "homeUrl": "https://jmanga.cloud"
+          }
+        ]
+      },
+      {
+        "name": "J-N Books",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.jnbooks",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.jnbooks-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/jnbooks/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.jnbooks-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2876739237900975302",
+            "name": "J-N Books",
+            "language": "ja",
+            "homeUrl": "https://comic.j-nbooks.jp"
+          }
+        ]
+      },
+      {
+        "name": "Jump Rookie!",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.jumprookie",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.jumprookie-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/jumprookie/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.jumprookie-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4194563020378281165",
+            "name": "Jump Rookie!",
+            "language": "ja",
+            "homeUrl": "https://rookie.shonenjump.com"
+          }
+        ]
+      },
+      {
+        "name": "Jump Toon",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.jumptoon",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.jumptoon-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/jumptoon/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.jumptoon-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2618336401735517644",
+            "name": "Jump Toon",
+            "language": "ja",
+            "homeUrl": "https://jumptoon.com"
+          }
+        ]
+      },
+      {
+        "name": "KadoComi",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.kadocomi",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.kadocomi-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/kadocomi/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.kadocomi-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "8396089563187142394",
+            "name": "カドコミ",
+            "language": "ja",
+            "homeUrl": "https://comic-walker.com"
+          }
+        ]
+      },
+      {
+        "name": "KimiComi",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.kimicomi",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.kimicomi-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/kimicomi/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.kimicomi-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "645302785022492537",
+            "name": "KimiComi",
+            "language": "ja",
+            "homeUrl": "https://kimicomi.com"
+          }
+        ]
+      },
+      {
+        "name": "KissLove",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.kisslove",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.kisslove-v1.6.23.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/kisslove/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.kisslove-v1.6.23.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106023",
+        "versionName": "1.6.23",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6304246026723672697",
+            "name": "KissLove",
+            "language": "ja",
+            "homeUrl": "https://klz9.com"
+          }
+        ]
+      },
+      {
+        "name": "Klmanga",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.klmanga",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.klmanga-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/klmanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.klmanga-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "8259697963479062674",
+            "name": "Klmanga",
+            "language": "ja",
+            "homeUrl": "https://klmanga.show"
+          }
+        ]
+      },
+      {
+        "name": "Klto9",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.klto9",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.klto9-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/klto9/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.klto9-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3136857802804349121",
+            "name": "Klto9",
+            "language": "ja",
+            "homeUrl": "https://klto9.com"
+          }
+        ]
+      },
+      {
+        "name": "Kmansin09",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.kmansin09",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.kmansin09-v1.6.65.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/kmansin09/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.kmansin09-v1.6.65.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106065",
+        "versionName": "1.6.65",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4046163527731172053",
+            "name": "Kmansin09",
+            "language": "ja",
+            "homeUrl": "https://kmansin09.top"
+          }
+        ]
+      },
+      {
+        "name": "Kumaraw",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.kumaraw",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.kumaraw-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/kumaraw/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.kumaraw-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6580524146378639197",
+            "name": "Kumaraw",
+            "language": "ja",
+            "homeUrl": "https://kumaraw.com"
+          }
+        ]
+      },
+      {
+        "name": "Kurage Bunch",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.kuragebunch",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.kuragebunch-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/kuragebunch/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.kuragebunch-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3000787516439188863",
+            "name": "Kurage Bunch",
+            "language": "ja",
+            "homeUrl": "https://kuragebunch.com"
+          }
+        ]
+      },
+      {
+        "name": "Lezhin Comics",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.lezhincomics",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.lezhincomics-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/lezhincomics/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.lezhincomics-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "476120767513598618",
+            "name": "Lezhin Comics",
+            "language": "ja",
+            "homeUrl": "https://lezhin.jp"
+          }
+        ]
+      },
+      {
+        "name": "Line Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.linemanga",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.linemanga-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/linemanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.linemanga-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7324763859222949244",
+            "name": "Line Manga",
+            "language": "ja",
+            "homeUrl": "https://manga.line.me"
+          }
+        ]
+      },
+      {
+        "name": "Magazine Pocket",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.magazinepocket",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.magazinepocket-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/magazinepocket/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.magazinepocket-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "583369548372015159",
+            "name": "Magazine Pocket",
+            "language": "ja",
+            "homeUrl": "https://pocket.shonenmagazine.com"
+          }
+        ]
+      },
+      {
+        "name": "MAGCOMI",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.magcomi",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.magcomi-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/magcomi/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.magcomi-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8643773902904736600",
+            "name": "MAGCOMI",
+            "language": "ja",
+            "homeUrl": "https://magcomi.com"
+          }
+        ]
+      },
+      {
+        "name": "MagKan",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.magkan",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.magkan-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/magkan/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.magkan-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8826192789792786070",
+            "name": "MagKan",
+            "language": "ja",
+            "homeUrl": "https://kansai.mag-garden.co.jp"
+          }
+        ]
+      },
+      {
+        "name": "Manga1000",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.manga1000",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.manga1000-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/manga1000/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.manga1000-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2990178902658283254",
+            "name": "Manga1000",
+            "language": "ja",
+            "homeUrl": "https://hachiraw.win"
+          }
+        ]
+      },
+      {
+        "name": "MangaBang Comics",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangabang",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangabang-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangabang/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangabang-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6323380629311776595",
+            "name": "MangaBang Comics",
+            "language": "ja",
+            "homeUrl": "https://comics.manga-bang.com"
+          }
+        ]
+      },
+      {
+        "name": "MangaBox",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangaboxme",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangaboxme-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangaboxme/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangaboxme-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "1624494110013319952",
+            "name": "MangaBox",
+            "language": "ja",
+            "homeUrl": "https://www.mangabox.me"
+          }
+        ]
+      },
+      {
+        "name": "MangaBu",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangabu",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangabu-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangabu/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangabu-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1497299793762441095",
+            "name": "MangaBu",
+            "language": "ja",
+            "homeUrl": "https://mangabu.jp"
+          }
+        ]
+      },
+      {
+        "name": "Champion Cross",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangacross",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangacross-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/championcross/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangacross-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4711824862797870329",
+            "name": "Champion Cross",
+            "language": "ja",
+            "homeUrl": "https://championcross.jp"
+          }
+        ]
+      },
+      {
+        "name": "Manga-5",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangafive",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangafive-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangafive/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangafive-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8712903623054427832",
+            "name": "Manga-5",
+            "language": "ja",
+            "homeUrl": "https://manga-5.com"
+          }
+        ]
+      },
+      {
+        "name": "NihonKuni",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangagun",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangagun-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/nihonkuni/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangagun-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3811800324362294701",
+            "name": "NihonKuni",
+            "language": "ja",
+            "homeUrl": "https://nihonkuni.com"
+          }
+        ]
+      },
+      {
+        "name": "MangaHot WEB",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangahotweb",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangahotweb-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangahotweb/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangahotweb-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3776633555263451123",
+            "name": "マンガほっと",
+            "language": "ja",
+            "homeUrl": "https://web.mangahot.jp"
+          }
+        ]
+      },
+      {
+        "name": "Manga Kingdom",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangakingdom",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangakingdom-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangakingdom/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangakingdom-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3806352284314527898",
+            "name": "Manga Kingdom",
+            "language": "ja",
+            "homeUrl": "https://comic.k-manga.jp"
+          }
+        ]
+      },
+      {
+        "name": "Manga Koma",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangakoma",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangakoma-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangakoma/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangakoma-v1.6.5.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "7992028141782192896",
+            "name": "Manga Koma",
+            "language": "ja",
+            "homeUrl": "https://mangakoma01.top"
+          }
+        ]
+      },
+      {
+        "name": "MangaKuro",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangakuro",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangakuro-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangakuro/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangakuro-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "4278045440527026000",
+            "name": "MangaKuro",
+            "language": "ja",
+            "homeUrl": "https://mangakuro.net"
+          }
+        ]
+      },
+      {
+        "name": "Mangalt",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangalt",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangalt-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangalt/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangalt-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1153097454471755439",
+            "name": "Mangalt",
+            "language": "ja",
+            "homeUrl": "https://mangalt.jp"
+          }
+        ]
+      },
+      {
+        "name": "MangaMee",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangamee",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangamee-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangamee/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangamee-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5152016637336953348",
+            "name": "MangaMee",
+            "language": "ja",
+            "homeUrl": "https://manga-mee.jp"
+          }
+        ]
+      },
+      {
+        "name": "MangaMeets",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangameets",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangameets-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangameets/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangameets-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2561264003659474410",
+            "name": "MangaMeets",
+            "language": "ja",
+            "homeUrl": "https://manga-meets.jp"
+          }
+        ]
+      },
+      {
+        "name": "MangaNo",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangano",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangano-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangano/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangano-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7717838940254847800",
+            "name": "MangaNo",
+            "language": "ja",
+            "homeUrl": "https://manga-no.com"
+          }
+        ]
+      },
+      {
+        "name": "Manga One",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangaone",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangaone-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangaone/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangaone-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7948822981386785924",
+            "name": "Manga One",
+            "language": "ja",
+            "homeUrl": "https://manga-one.com"
+          }
+        ]
+      },
+      {
+        "name": "Manga-Park",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangaparkpublisher",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangaparkpublisher-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangaparkpublisher/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangaparkpublisher-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2905661176145448719",
+            "name": "Manga-Park",
+            "language": "ja",
+            "homeUrl": "https://manga-park.com"
+          }
+        ]
+      },
+      {
+        "name": "MangaRaw",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangaraw",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangaraw-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangaraw/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangaraw-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7355525645759373300",
+            "name": "MangaRaw",
+            "language": "ja",
+            "homeUrl": "https://mangaraw.co.uk"
+          }
+        ]
+      },
+      {
+        "name": "Mangaraw.best",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangarawbest",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangarawbest-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangarawbest/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangarawbest-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "5626323664838879030",
+            "name": "Mangaraw.best",
+            "language": "ja",
+            "homeUrl": "https://mangaraw.best"
+          }
+        ]
+      },
+      {
+        "name": "Mangaraw.ink",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangarawink",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangarawink-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangarawink/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangarawink-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3854652698619054740",
+            "name": "Mangaraw.ink",
+            "language": "ja",
+            "homeUrl": "https://mangaraw.ink"
+          }
+        ]
+      },
+      {
+        "name": "MangaRawJP",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangarawjp",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangarawjp-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangarawjp/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangarawjp-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3036990057284261953",
+            "name": "MangaRawJP",
+            "language": "ja",
+            "homeUrl": "https://mangarawjp.net"
+          }
+        ]
+      },
+      {
+        "name": "Mangaruu",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangaruu",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangaruu-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangaruu/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangaruu-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "666279889019994075",
+            "name": "Mangaruu",
+            "language": "ja",
+            "homeUrl": "https://mangaruu.com"
+          }
+        ]
+      },
+      {
+        "name": "Manga Rw",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangarw",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangarw-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangarw/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangarw-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7145934117309913101",
+            "name": "Manga Rw",
+            "language": "ja",
+            "homeUrl": "https://mangarw.com"
+          }
+        ]
+      },
+      {
+        "name": "Manga Saison",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangasaison",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangasaison-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangasaison/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangasaison-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7468001507218227155",
+            "name": "Manga Saison",
+            "language": "ja",
+            "homeUrl": "https://mechacomi.jp"
+          }
+        ]
+      },
+      {
+        "name": "Manga SPA",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangaspa",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangaspa-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangaspa/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangaspa-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2566686121922544500",
+            "name": "Manga SPA",
+            "language": "ja",
+            "homeUrl": "https://mangaspa.nikkan-spa.jp"
+          }
+        ]
+      },
+      {
+        "name": "Manga Time Square",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangatimesquare",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangatimesquare-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangatimesquare/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangatimesquare-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5972758064357912813",
+            "name": "Manga Time Square",
+            "language": "ja",
+            "homeUrl": "https://mangatime-square.com"
+          }
+        ]
+      },
+      {
+        "name": "Manga Toshokan Z",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangatoshokanz",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangatoshokanz-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangatoshokanz/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangatoshokanz-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7564150377964448106",
+            "name": "マンガ図書館Z",
+            "language": "ja",
+            "homeUrl": "https://www.mangaz.com"
+          }
+        ]
+      },
+      {
+        "name": "Manga UP! (Japan)",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangaupjapan",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangaupjapan-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangaupjapan/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangaupjapan-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "697820552173578283",
+            "name": "Manga UP! (Japan)",
+            "language": "ja",
+            "homeUrl": "https://www.manga-up.com"
+          }
+        ]
+      },
+      {
+        "name": "Manga Zegra",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mangazegra",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangazegra-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangazegra/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mangazegra-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1066937743995646358",
+            "name": "Manga Zegra",
+            "language": "ja",
+            "homeUrl": "https://manga-zegra.com"
+          }
+        ]
+      },
+      {
+        "name": "Mecha Comic",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mechacomic",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mechacomic-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mechacomic/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mechacomic-v1.6.5.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "4109851891728963895",
+            "name": "Mecha Comic",
+            "language": "ja",
+            "homeUrl": "https://mechacomic.jp"
+          }
+        ]
+      },
+      {
+        "name": "Mokuro",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.mokuro",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mokuro-v1.6.9.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mokuro/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.mokuro-v1.6.9.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3707487231227345638",
+            "name": "Mokuro",
+            "language": "ja",
+            "homeUrl": "https://mokuro.moe"
+          }
+        ]
+      },
+      {
+        "name": "MomonGA",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.momonga",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.momonga-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/momonga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.momonga-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "5332628982027198645",
+            "name": "momon:GA",
+            "language": "ja",
+            "homeUrl": "https://momon-ga.la"
+          }
+        ]
+      },
+      {
+        "name": "Music Book Japan",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.musicbookjp",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.musicbookjp-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/musicbookjp/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.musicbookjp-v1.6.5.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "4867228037042567585",
+            "name": "Music Book Japan",
+            "language": "ja",
+            "homeUrl": "https://music-book.jp"
+          }
+        ]
+      },
+      {
+        "name": "Nami Comic",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.namicomic",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.namicomic-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/namicomic/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.namicomic-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "1860491637286237325",
+            "name": "Nami Comic",
+            "language": "ja",
+            "homeUrl": "https://namicomic.jp"
+          }
+        ]
+      },
+      {
+        "name": "Nicomanga",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.nicomanga",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.nicomanga-v1.6.17.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/nicomanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.nicomanga-v1.6.17.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106017",
+        "versionName": "1.6.17",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "5680590515266301834",
+            "name": "Nicomanga",
+            "language": "ja",
+            "homeUrl": "https://nicomanga.com"
+          }
+        ]
+      },
+      {
+        "name": "Nicovideo Seiga",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.nicovideoseiga",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.nicovideoseiga-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/nicovideoseiga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.nicovideoseiga-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1452408892924080686",
+            "name": "Nicovideo Seiga",
+            "language": "ja",
+            "homeUrl": "https://sp.manga.nicovideo.jp"
+          }
+        ]
+      },
+      {
+        "name": "Nikkangecchan",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.nikkangecchan",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.nikkangecchan-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/nikkangecchan/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.nikkangecchan-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5200293225675847390",
+            "name": "Nikkangecchan",
+            "language": "ja",
+            "homeUrl": "https://nikkangecchan.jp"
+          }
+        ]
+      },
+      {
+        "name": "NukiBooks",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.nukibooks",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.nukibooks-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/nukibooks/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.nukibooks-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "5179763109109786309",
+            "name": "ヌキブックス",
+            "language": "ja",
+            "homeUrl": "https://nukibooks.com"
+          }
+        ]
+      },
+      {
+        "name": "Ohta Web Comic",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.ohtawebcomic",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.ohtawebcomic-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/ohtawebcomic/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.ohtawebcomic-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "1056568527385317039",
+            "name": "Ohta Web Comic",
+            "language": "ja",
+            "homeUrl": "https://webcomic.ohtabooks.com"
+          }
+        ]
+      },
+      {
+        "name": "Our Feel",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.ourfeel",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.ourfeel-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/ourfeel/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.ourfeel-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "783189652313877732",
+            "name": "Our Feel",
+            "language": "ja",
+            "homeUrl": "https://ourfeel.jp"
+          }
+        ]
+      },
+      {
+        "name": "Pash Up!",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.pashup",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.pashup-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/pashup/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.pashup-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4500173675620672840",
+            "name": "Pash Up!",
+            "language": "ja",
+            "homeUrl": "https://pash-up.jp"
+          }
+        ]
+      },
+      {
+        "name": "PiaComic",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.piacomic",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.piacomic-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/piacomic/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.piacomic-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2932724617903419016",
+            "name": "PiaComic",
+            "language": "ja",
+            "homeUrl": "https://piacomic.jp"
+          }
+        ]
+      },
+      {
+        "name": "Piccoma",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.piccoma",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.piccoma-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/piccoma/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.piccoma-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7159690625157327655",
+            "name": "Piccoma",
+            "language": "ja",
+            "homeUrl": "https://piccoma.com"
+          }
+        ]
+      },
+      {
+        "name": "PIE COMICS",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.piecomics",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.piecomics-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/piecomics/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.piecomics-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8591257649902401345",
+            "name": "PIE COMICS",
+            "language": "ja",
+            "homeUrl": "https://comics.pie.co.jp"
+          }
+        ]
+      },
+      {
+        "name": "Pixiv Comic",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.pixivcomic",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.pixivcomic-v1.6.9.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/pixivcomic/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.pixivcomic-v1.6.9.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2937751339618832603",
+            "name": "Pixivコミック",
+            "language": "ja",
+            "homeUrl": "https://comic.pixiv.net"
+          }
+        ]
+      },
+      {
+        "name": "Raw1001",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.raw1001",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.raw1001-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/raw1001/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.raw1001-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3349575794425308347",
+            "name": "Raw1001",
+            "language": "ja",
+            "homeUrl": "https://raw1001.net",
+            "mirrorUrls": [
+              "https://raw1001.net",
+              "https://rawkuro.net"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Raw18",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.raw18",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.raw18-v1.6.29.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/raw18/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.raw18-v1.6.29.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106029",
+        "versionName": "1.6.29",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "2238636513447052332",
+            "name": "Raw18",
+            "language": "ja",
+            "homeUrl": "https://raw18.chat"
+          }
+        ]
+      },
+      {
+        "name": "RawBaka",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.rawbaka",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rawbaka-v1.6.58.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/rawbaka/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rawbaka-v1.6.58.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106058",
+        "versionName": "1.6.58",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6022634600056613514",
+            "name": "RawBaka",
+            "language": "ja",
+            "homeUrl": "https://rawbaka.site"
+          }
+        ]
+      },
+      {
+        "name": "Rawdevart.art",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.rawdevartart",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rawdevartart-v1.6.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/rawdevartart/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rawdevartart-v1.6.7.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3401714773439070137",
+            "name": "Rawdevart.art",
+            "language": "ja",
+            "homeUrl": "https://rawdevart.art"
+          }
+        ]
+      },
+      {
+        "name": "Rawfree",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.rawfree",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rawfree-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/rawfree/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rawfree-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "4472902231671437294",
+            "name": "Rawfree",
+            "language": "ja",
+            "homeUrl": "https://rawfree.news"
+          }
+        ]
+      },
+      {
+        "name": "RawINU",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.rawinu",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rawinu-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/rawinu/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rawinu-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7788489411010171607",
+            "name": "RawINU",
+            "language": "ja",
+            "homeUrl": "https://rawinu.com"
+          }
+        ]
+      },
+      {
+        "name": "Rawkuma",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.rawkuma",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rawkuma-v1.6.44.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/rawkuma/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rawkuma-v1.6.44.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106044",
+        "versionName": "1.6.44",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "5746834068092446709",
+            "name": "Rawkuma",
+            "language": "ja",
+            "homeUrl": "https://rawkuma.net"
+          }
+        ]
+      },
+      {
+        "name": "RawLazy",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.rawlazy",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rawlazy-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/rawlazy/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rawlazy-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "688727597644760193",
+            "name": "RawLazy",
+            "language": "ja",
+            "homeUrl": "https://rawlazy.io"
+          }
+        ]
+      },
+      {
+        "name": "WeLoveManga",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.rawlh",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rawlh-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/rawlh/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rawlh-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7595224096258102519",
+            "name": "WeLoveManga",
+            "language": "ja",
+            "homeUrl": "https://weloma.net"
+          }
+        ]
+      },
+      {
+        "name": "Raw Otaku",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.rawotaku",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rawotaku-v1.6.6.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/rawotaku/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rawotaku-v1.6.6.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7370546749583817262",
+            "name": "Raw Otaku",
+            "language": "ja",
+            "homeUrl": "https://rawotaku.com"
+          }
+        ]
+      },
+      {
+        "name": "RawSakura",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.rawsakura",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rawsakura-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/rawsakura/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rawsakura-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3101702738832986286",
+            "name": "RawSakura",
+            "language": "ja",
+            "homeUrl": "https://rawsakura.org"
+          }
+        ]
+      },
+      {
+        "name": "Raw UwU",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.rawuwu",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rawuwu-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/rawuwu/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rawuwu-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2270841189174019045",
+            "name": "Raw UwU",
+            "language": "ja",
+            "homeUrl": "https://rawuwu.net"
+          }
+        ]
+      },
+      {
+        "name": "RawNaver",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.rawxz",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rawxz-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/miuraw/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rawxz-v1.6.5.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7950551186567193810",
+            "name": "RawNaver",
+            "language": "ja",
+            "homeUrl": "https://rawnaver.com"
+          }
+        ]
+      },
+      {
+        "name": "Reader Store",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.readerstore",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.readerstore-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/readerstore/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.readerstore-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "424606783143704524",
+            "name": "Reader Store",
+            "language": "ja",
+            "homeUrl": "https://ebookstore.sony.jp"
+          }
+        ]
+      },
+      {
+        "name": "RimacomiPlus",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.rimacomiplus",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rimacomiplus-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/rimacomiplus/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.rimacomiplus-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8784054084293367959",
+            "name": "RimacomiPlus",
+            "language": "ja",
+            "homeUrl": "https://rimacomiplus.jp"
+          }
+        ]
+      },
+      {
+        "name": "Sen Manga",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.senmanga",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.senmanga-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/senmanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.senmanga-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "7715542271185249444",
+            "name": "Sen Manga",
+            "language": "ja",
+            "homeUrl": "https://raw.senmanga.com"
+          }
+        ]
+      },
+      {
+        "name": "Shonen Jump+",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.shonenjumpplus",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.shonenjumpplus-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/shonenjumpplus/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.shonenjumpplus-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5161357527629843269",
+            "name": "Shonen Jump+",
+            "language": "ja",
+            "homeUrl": "https://shonenjumpplus.com"
+          }
+        ]
+      },
+      {
+        "name": "Sokuyomi",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.sokuyomi",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.sokuyomi-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/sokuyomi/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.sokuyomi-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3115293328774708452",
+            "name": "Sokuyomi",
+            "language": "ja",
+            "homeUrl": "https://sokuyomi.jp"
+          }
+        ]
+      },
+      {
+        "name": "SoraRaw",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.soraraw",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.soraraw-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/soraraw/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.soraraw-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "8499664924001897518",
+            "name": "SoraRaw",
+            "language": "ja",
+            "homeUrl": "https://soraraw.com"
+          }
+        ]
+      },
+      {
+        "name": "SpoilerPlus",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.spoilerplus",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.spoilerplus-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/spoilerplus/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.spoilerplus-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "4216341778311199267",
+            "name": "SpoilerPlus",
+            "language": "ja",
+            "homeUrl": "https://spoilerplus.sc"
+          }
+        ]
+      },
+      {
+        "name": "Sugo Comics",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.sugocomics",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.sugocomics-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/sugocomics/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.sugocomics-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "4036523004624942398",
+            "name": "Sugo Comics",
+            "language": "ja",
+            "homeUrl": "https://nadeshiko-shoten.jp"
+          }
+        ]
+      },
+      {
+        "name": "Sunday Web Every",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.sundaywebevery",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.sundaywebevery-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/sundaywebevery/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.sundaywebevery-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "8083066303045184316",
+            "name": "Sunday Web Every",
+            "language": "ja",
+            "homeUrl": "https://www.sunday-webry.com"
+          }
+        ]
+      },
+      {
+        "name": "Syosetu (Unoriginal)",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.syosetuunoriginal",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.syosetuunoriginal-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/syosetuunoriginal/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.syosetuunoriginal-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "8514446185563987313",
+            "name": "Syosetu (Unoriginal)",
+            "language": "ja",
+            "homeUrl": "https://syosetu.toys"
+          }
+        ]
+      },
+      {
+        "name": "TakeComic",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.takecomic",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.takecomic-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/takecomic/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.takecomic-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5158991361251014104",
+            "name": "TakeComic",
+            "language": "ja",
+            "homeUrl": "https://takecomic.jp"
+          }
+        ]
+      },
+      {
+        "name": "Tonari no Young Jump",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.tonarinoyoungjump",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.tonarinoyoungjump-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/tonarinoyoungjump/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.tonarinoyoungjump-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5726629019734498294",
+            "name": "Tonari no Young Jump",
+            "language": "ja",
+            "homeUrl": "https://tonarinoyj.jp"
+          }
+        ]
+      },
+      {
+        "name": "Torch Comics",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.torchcomics",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.torchcomics-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/torchcomics/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.torchcomics-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1835566331167834452",
+            "name": "Torch Comics",
+            "language": "ja",
+            "homeUrl": "https://to-ti.in"
+          }
+        ]
+      },
+      {
+        "name": "Twi4",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.twi4",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.twi4-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/twi4/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.twi4-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "493846804748918744",
+            "name": "Twi4",
+            "language": "ja",
+            "homeUrl": "https://sai-zen-sen.jp/comics/twi4"
+          }
+        ]
+      },
+      {
+        "name": "U-NEXT",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.unext",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.unext-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/unext/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.unext-v1.6.5.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "1896940876613282856",
+            "name": "U-NEXT",
+            "language": "ja",
+            "homeUrl": "https://video.unext.jp"
+          }
+        ]
+      },
+      {
+        "name": "Love4u",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.welovemangaone",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.welovemangaone-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/welovemangaone/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.welovemangaone-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "1647179844716143786",
+            "name": "Love4u",
+            "language": "ja",
+            "homeUrl": "https://love4u.net"
+          }
+        ]
+      },
+      {
+        "name": "Weekly Young Magazine",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.yanmaga",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.yanmaga-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/yanmaga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.yanmaga-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2126618372106431410",
+            "name": "ヤンマガ（マンガ）",
+            "language": "ja",
+            "homeUrl": "https://yanmaga.jp"
+          },
+          {
+            "id": "2227240489801599645",
+            "name": "ヤンマガ（グラビア）",
+            "language": "ja",
+            "homeUrl": "https://yanmaga.jp"
+          }
+        ]
+      },
+      {
+        "name": "Young Jump+",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.ynjn",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.ynjn-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/ynjn/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.ynjn-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3322701627784242064",
+            "name": "Young Jump+",
+            "language": "ja",
+            "homeUrl": "https://ynjn.jp"
+          }
+        ]
+      },
+      {
+        "name": "Yomonga",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.yomonga",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.yomonga-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/yomonga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.yomonga-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7561635982432447429",
+            "name": "Yomonga",
+            "language": "ja",
+            "homeUrl": "https://www.yomonga.com"
+          }
+        ]
+      },
+      {
+        "name": "Young Animal",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.younganimal",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.younganimal-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/younganimal/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.younganimal-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3590997004623427971",
+            "name": "Young Animal",
+            "language": "ja",
+            "homeUrl": "https://younganimal.com"
+          }
+        ]
+      },
+      {
+        "name": "Young Champion",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.youngchampion",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.youngchampion-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/youngchampion/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.youngchampion-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "162182610453532778",
+            "name": "Young Champion",
+            "language": "ja",
+            "homeUrl": "https://youngchampion.jp"
+          }
+        ]
+      },
+      {
+        "name": "Zebrack",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.zebrack",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.zebrack-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/zebrack/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.zebrack-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "1426538841423697673",
+            "name": "Zebrack",
+            "language": "ja",
+            "homeUrl": "https://zebrack-comic.shueisha.co.jp"
+          }
+        ]
+      },
+      {
+        "name": "Zenon",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.zenon",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.zenon-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/zenon/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.zenon-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5353704886651317926",
+            "name": "Zenon",
+            "language": "ja",
+            "homeUrl": "https://comic-zenon.com"
+          }
+        ]
+      },
+      {
+        "name": "Zerosum Online",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.zerosumonline",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.zerosumonline-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/zerosumonline/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/f8f1cfa-2/tachiyomi-ja.zerosumonline-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "8525996702535864887",
+            "name": "Zerosum Online",
+            "language": "ja",
+            "homeUrl": "https://zerosumonline.com"
+          }
+        ]
+      }
+    ]
+  }
+}
