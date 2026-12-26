@@ -1487,13 +1487,13 @@
         "name": "Kmansin09",
         "packageName": "eu.kanade.tachiyomi.extension.ja.kmansin09",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-1/tachiyomi-ja.kmansin09-v1.6.68.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-ja.kmansin09-v1.6.69.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/kmansin09/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-1/tachiyomi-ja.kmansin09-v1.6.68.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-ja.kmansin09-v1.6.69.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106068",
-        "versionName": "1.6.68",
+        "versionCode": "106069",
+        "versionName": "1.6.69",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2033,13 +2033,13 @@
         "name": "Mangaraw.ai",
         "packageName": "eu.kanade.tachiyomi.extension.ja.mangarawai",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-2/tachiyomi-ja.mangarawai-v1.6.0.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-ja.mangarawai-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mangarawai/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-2/tachiyomi-ja.mangarawai-v1.6.0.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-ja.mangarawai-v1.6.1.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106000",
-        "versionName": "1.6.0",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2306,13 +2306,13 @@
         "name": "Mokuro",
         "packageName": "eu.kanade.tachiyomi.extension.ja.mokuro",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-2/tachiyomi-ja.mokuro-v1.6.9.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-ja.mokuro-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/mokuro/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-2/tachiyomi-ja.mokuro-v1.6.9.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-ja.mokuro-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2751,9 +2751,9 @@
         "name": "Rawkuma",
         "packageName": "eu.kanade.tachiyomi.extension.ja.rawkuma",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-2/tachiyomi-ja.rawkuma-v1.6.45.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-ja.rawkuma-v1.6.45.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/rawkuma/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-2/tachiyomi-ja.rawkuma-v1.6.45.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-ja.rawkuma-v1.6.45.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106045",
@@ -2982,13 +2982,13 @@
         "name": "Sokuyomi",
         "packageName": "eu.kanade.tachiyomi.extension.ja.sokuyomi",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-2/tachiyomi-ja.sokuyomi-v1.6.3.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-ja.sokuyomi-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/sokuyomi/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-2/tachiyomi-ja.sokuyomi-v1.6.3.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-ja.sokuyomi-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -3024,13 +3024,13 @@
         "name": "SpoilerPlus",
         "packageName": "eu.kanade.tachiyomi.extension.ja.spoilerplus",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-2/tachiyomi-ja.spoilerplus-v1.6.2.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-ja.spoilerplus-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/spoilerplus/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-2/tachiyomi-ja.spoilerplus-v1.6.2.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-ja.spoilerplus-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -3038,6 +3038,27 @@
             "name": "SpoilerPlus",
             "language": "ja",
             "homeUrl": "https://spoilerplus.sc"
+          }
+        ]
+      },
+      {
+        "name": "SpoilerPlus (unoriginal)",
+        "packageName": "eu.kanade.tachiyomi.extension.ja.spoilerplusac",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-ja.spoilerplusac-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/spoilerplusac/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1284757-1/tachiyomi-ja.spoilerplusac-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6243893759758332103",
+            "name": "SpoilerPlus (unoriginal)",
+            "language": "ja",
+            "homeUrl": "https://spoilerplus.ac"
           }
         ]
       },
