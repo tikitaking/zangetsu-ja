@@ -2390,13 +2390,13 @@
         "name": "Nicomanga",
         "packageName": "eu.kanade.tachiyomi.extension.ja.nicomanga",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-1/tachiyomi-ja.nicomanga-v1.6.18.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-ja.nicomanga-v1.6.19.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/nicomanga/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-1/tachiyomi-ja.nicomanga-v1.6.18.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/1dea1cc/tachiyomi-ja.nicomanga-v1.6.19.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106018",
-        "versionName": "1.6.18",
+        "versionCode": "106019",
+        "versionName": "1.6.19",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
